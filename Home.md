@@ -58,6 +58,6 @@ En la preparación de los datos requerida para las visualizaciones se incluye di
 
 Selecciona (Click) una barra para enfocar, la visual de comportamiento mensual y de causa de siniestro, a la localidad seleccionada. 
 
-![Localidades](https://github.com/hpuentes/accidentes-trafico-bogota-2018/blob/master/localida2.png)
-![Meses 2018](https://github.com/hpuentes/accidentes-trafico-bogota-2018/blob/master/me2.png)
-![Causa Accidentalidad](https://github.com/hpuentes/accidentes-trafico-bogota-2018/blob/master/caus2.png)
+![Localidades](https://github.com/hpuentes/accidentes-trafico-bogota-2018/blob/master/localidad2.png)
+![Meses 2018](https://github.com/hpuentes/accidentes-trafico-bogota-2018/blob/master/mes2.png)
+![Causa Accidentalidad](https://github.com/hpuentes/accidentes-trafico-bogota-2018/blob/master/causa2.png)
