@@ -61,3 +61,15 @@ Selecciona (Click) una barra para enfocar, la visual de comportamiento mensual y
 ![Localidades](https://github.com/hpuentes/accidentes-trafico-bogota-2018/blob/master/localidad2.png)
 ![Meses 2018](https://github.com/hpuentes/accidentes-trafico-bogota-2018/blob/master/mes2.png)
 ![Causa Accidentalidad](https://github.com/hpuentes/accidentes-trafico-bogota-2018/blob/master/causa2.png)
+
+## Tecnologías usadas
+
+* D3@5
+* Javascript
+
+## Visualización 
+
+https://observablehq.com/@hpuentes/accidentes-de-trafico-segun-su-gravedad-en-las-diferentes-l
+
+## Autor
+Hermes Puentes Navarro https://www.linkedin.com/in/hermes-puentes-navarro-1898b2b3/
