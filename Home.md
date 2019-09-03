@@ -50,6 +50,8 @@ En la preparación de los datos requerida para las visualizaciones se incluye di
 
 ### Selecciona la categoría de accidente de tráfico.
 
+![Tipo de accidente](https://github.com/hpuentes/accidentes-trafico-bogota-2018/blob/master/tipo.png)
+
 - La categoría "Accidentes de tráfico" corresponde a todos los accidentes de tránsito.
 - La categoría "Accidentes de tráfico con heridos" corresponde a los accidentes donde hubo al menos un herido.
 - La categoría "Accidentes de tráfico con muertos" corresponde a todos los accidentes de tránsito donde hubo al menos un muerto.
