@@ -12,3 +12,22 @@ El principal objetivo de esta herramienta es servir de apoyo logístico a las pa
 Esta herramienta entrega información valiosa sobre la distribución de accidentalidad, generando como principal valor el entender el comportamiento estacional y causal a nivel de Ciudad y de sus localidades, ayudando a los policias de tránsito a organizar el operativo de control de tránsito más apropiado dada las principales causas de accidentalidad a lo largo del año.
 
 Esta visualización corresponde a una presentación interactiva de la accidentalidad en vehículos automotores en la ciudad de Bogotá durante el año 2018. Se cuenta con tres categorías de accidentes de tráfico (Accidentes de tráfico, Accidentes de tráfico con heridos y Accidentes de tráfico con muertos) por medio de los cuales se puede entender como fue el comportamiento por localidad, incidentes mensuales y causa del siniestro. Adicional se puede seleccionar una localidad (Dar click sobre la barra) y de forma interactiva se visualiza la cantidad de siniestros a lo largo del año y la cantidad de sinisestros por causa, enfocado exclusivamente en la localidad seleccionada. La visual de causa del accidente presenta el top 10 de principales causas y excluye las causas registradas como "OTRA" y como " ".
+
+## Main Task
+1. LOOKUP, on the different type of traffic accidents, the DISTRIBUTION of the quantity of incidents by month, cause and Bogotá location. 
+
+### Secondary Task´s
+1. COMPARE the quantity of montly traffic accidents during the 2018 TREND, for each Bogotá location.
+2. COMPARE the quantity of traffic accidents by causes DISTRIBUTION, for each Bogotá location.
+
+## WHAT?
+
+### Attributes: 
+* mes: Ordinal.
+* localidad: Categorical.
+* causa: Categorical.
+* muertos: Quantitative, Sequential.
+* heridos: Quantitative, Sequential.
+
+### Dataset:
+* Table (Temporal) with static availability
