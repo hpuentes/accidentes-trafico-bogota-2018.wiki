@@ -73,3 +73,7 @@ https://observablehq.com/@hpuentes/accidentes-de-trafico-segun-su-gravedad-en-la
 
 ## Autor
 Hermes Puentes Navarro https://www.linkedin.com/in/hermes-puentes-navarro-1898b2b3/
+
+## Conclusiones
+
+La incidencia de accidentes de tráfico en la ciudad de 2018 tiene como localidad donde se presenta mayor cantidad de siniestros es Kennedy y Engativa, tanto para accidentes con heridos y con muertos. Las muertes por accidente de tráfico tiene como principales causas Desobedecer las señales de tránsito y el exceso de velocidad. La cantidad de accidentes de tránsito se comporta de forma uniforme a excepción del mes de Enero, puede ser porque la ciudad se encuentra con menor cantidad de vehículos por temporada de vacaciones.
