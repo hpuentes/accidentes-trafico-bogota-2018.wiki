@@ -31,3 +31,27 @@ Esta visualización corresponde a una presentación interactiva de la accidental
 
 ### Dataset:
 * Table (Temporal) with static availability
+
+## WHY?
+1. LOOKUP, on the different type of traffic accidents, the DISTRIBUTION of the quantity of incidents by month, cause and Bogotá location. 
+1. COMPARE the quantity of montly traffic accidents during the 2018 TREND, for each Bogotá location.
+2. COMPARE the quantity of traffic accidents by causes DISTRIBUTION, for each Bogotá location.
+
+## HOW?
+* FILTER the month and cause distribution with the subset of traffic accidents of the selected Bogotá location. 
+* HUE with colors the Bogotá locations at the traffic accidents distribution.
+* ORDER the traffic accidents distribution by quantity of incidents by location, month and cause.
+* ALIGN the traffic accident bars at left for the location and cause visualization.
+* SELECT the bar of Bogotá location to get the month and cause distribution for that location.
+
+### Ejercicio de consumo y preparación de datos. 
+
+En la preparación de los datos requerida para las visualizaciones se incluye diferentes tareas de agrupamiento, filtrado y ordenamiento, en donde se dejan lista los datos para que pueda responder a las vistas interactivas.
+
+### Selecciona la categoría de accidente de tráfico.
+
+- La categoría "Accidentes de tráfico" corresponde a todos los accidentes de tránsito.
+- La categoría "Accidentes de tráfico con heridos" corresponde a los accidentes donde hubo al menos un herido.
+- La categoría "Accidentes de tráfico con muertos" corresponde a todos los accidentes de tránsito donde hubo al menos un muerto.
+
+Selecciona (Click) una barra para enfocar, la visual de comportamiento mensual y de causa de siniestro, a la localidad seleccionada. 
