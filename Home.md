@@ -39,7 +39,7 @@ Esta visualización corresponde a una presentación interactiva de la accidental
 
 ## HOW?
 * FILTER the month and cause distribution with the subset of traffic accidents of the selected Bogotá location. 
-* HUE with colors the Bogotá locations at the traffic accidents distribution.
+* HUE with the colors orange, red and salmon depending the accident type, Red is accident with murder.
 * ORDER the traffic accidents distribution by quantity of incidents by location, month and cause.
 * ALIGN the traffic accident bars at left for the location and cause visualization.
 * SELECT the bar of Bogotá location to get the month and cause distribution for that location.
